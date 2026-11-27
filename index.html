@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f0f0f">
+  <meta name="description" content="Устат — барбершоп в Оше. Стрижки, фейды, борода и бритьё. Онлайн-запись через WhatsApp.">
+  <title>Устат — барбершоп в Оше</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=1">
+  <script defer src="config.js?v=1"></script>
+  <script defer src="app.js?v=1"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+    <symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.3 7.6L4 20l.9-4.2A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M9 8c-.6 2.4 2.7 5.8 5.1 5.7l1.2-1.1M9 8l1 1.2M15.3 12.6l-1.3-.7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/></symbol>
+  </svg>
+  <a class="skip" href="#main">К содержимому</a>
+
+  <div class="demo-strip"><span>Учебный проект: запись не создаётся автоматически</span><a href="https://knifell.github.io/ilyaz-web-portfolio/#work">Назад в портфолио ↗</a></div>
+
+  <header class="top">
+    <div class="top-inner wrap">
+      <a class="logo" href="#"><svg class="ic" aria-hidden="true"><use href="#i-scissors"/></svg><span>Устат</span></a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a><a href="#masters">Мастера</a><a href="#works">Работы</a><a href="#contacts">Контакты</a>
+      </nav>
+      <a class="btn btn-accent btn-sm" href="#booking">Записаться</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Первый экран -->
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Чёткий фейд.<br><span>Ровная борода.</span></h1>
+        <p>Барбершоп в центре Оша. Выберите мастера и свободное время — запись займёт минуту.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent btn-lg" href="#booking">Записаться онлайн <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost btn-lg" href="#services">Прайс</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/img/hero.webp" width="1200" height="1600" alt="Барбер делает мужскую стрижку" fetchpriority="high">
+        <div class="hero-badge"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span id="hero-hours"></span></div>
+      </div>
+    </section>
+
+    <div class="ticker-wrap" aria-hidden="true"><div class="ticker"><div class="ticker-track"><span>Фейд</span><span>Борода</span><span>Классика</span><span>Королевское бритьё</span><span>Детская стрижка</span><span>Отец + сын</span><span>Фейд</span><span>Борода</span><span>Классика</span><span>Королевское бритьё</span><span>Детская стрижка</span><span>Отец + сын</span></div></div></div>
+
+    <!-- Услуги -->
+    <section class="services wrap" id="services" aria-labelledby="services-title">
+      <div class="section-head">
+        <h2 id="services-title">Услуги и цены</h2>
+        <p>Отметьте услуги — они сразу попадут в запись.</p>
+      </div>
+      <div class="price-list" id="price-list"></div>
+    </section>
+
+    <!-- Мастера -->
+    <section class="masters wrap" id="masters" aria-labelledby="masters-title">
+      <div class="section-head"><h2 id="masters-title">Мастера</h2></div>
+      <div class="master-grid" id="master-grid"></div>
+    </section>
+
+    <!-- Работы -->
+    <section class="works wrap" id="works" aria-labelledby="works-title">
+      <div class="section-head"><h2 id="works-title">Работы</h2></div>
+      <div class="work-grid" id="work-grid"></div>
+    </section>
+
+    <!-- Запись -->
+    <section class="booking wrap" id="booking" aria-labelledby="booking-title">
+      <div class="section-head">
+        <h2 id="booking-title">Запись онлайн</h2>
+        <p>Четыре шага. В конце откроется WhatsApp с готовым сообщением.</p>
+      </div>
+      <div class="booking-layout">
+        <form class="booking-form" id="booking-form" novalidate>
+          <fieldset class="step">
+            <legend><span class="step-num">1</span>Услуги</legend>
+            <div class="chips" id="b-services"></div>
+          </fieldset>
+          <fieldset class="step">
+            <legend><span class="step-num">2</span>Мастер</legend>
+            <div class="chips" id="b-masters"></div>
+          </fieldset>
+          <fieldset class="step">
+            <legend><span class="step-num">3</span>День и время</legend>
+            <div class="days" id="b-days"></div>
+            <div class="slots" id="b-slots"></div>
+            <p class="slots-note" id="slots-note"></p>
+          </fieldset>
+          <fieldset class="step">
+            <legend><span class="step-num">4</span>Контакты</legend>
+            <div class="fields">
+              <label>Имя<input name="name" autocomplete="given-name" maxlength="60" placeholder="Как к вам обращаться" required></label>
+              <label>Телефон<input name="phone" type="tel" autocomplete="tel" maxlength="20" placeholder="+996 …" required></label>
+            </div>
+            <label class="comment">Комментарий<input name="comment" maxlength="200" placeholder="Например: короче по бокам"></label>
+          </fieldset>
+        </form>
+        <aside class="summary" aria-live="polite">
+          <h3>Ваша запись</h3>
+          <dl id="summary-list"></dl>
+          <div class="summary-total"><span>Итого</span><strong id="summary-total">0 сом</strong></div>
+          <p class="summary-error" id="summary-error" role="alert"></p>
+          <button class="btn btn-accent btn-lg full" type="submit" form="booking-form"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Записаться через WhatsApp</button>
+          <p class="summary-note">Сначала покажем сообщение. Оплата — на месте.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Вопросы -->
+    <section class="faq wrap" aria-labelledby="faq-title">
+      <div class="section-head"><h2 id="faq-title">Вопросы</h2></div>
+      <div class="faq-list">
+        <details><summary>Можно прийти без записи?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Можно, если есть свободный мастер. С записью вы точно не будете ждать.</p></details>
+        <details><summary>Как отменить или перенести запись?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Напишите в тот же чат WhatsApp — лучше заранее, хотя бы за пару часов.</p></details>
+        <details><summary>Как оплатить?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>На месте после стрижки: наличными или переводом.</p></details>
+        <details><summary>Стрижёте детей?<svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Да, мальчиков до 12 лет. А услуга «Отец + сын» — две стрижки подряд у одного мастера.</p></details>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contacts wrap" id="contacts" aria-labelledby="contacts-title">
+      <div class="contacts-card">
+        <div class="contacts-copy">
+          <h2 id="contacts-title">Ждём в гости</h2>
+          <p class="contact-row"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span><b id="c-address"></b><small>Пример адреса для учебного проекта</small></span></p>
+          <p class="contact-row"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span><b id="c-hours"></b><small>Без выходных</small></span></p>
+          <a class="btn btn-accent btn-lg" href="#booking">Записаться</a>
+        </div>
+        <img class="contacts-photo" src="assets/img/interior.webp" width="1600" height="1067" alt="Зал барбершопа: кресла, зеркала и мойка" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="logo" href="#"><svg class="ic" aria-hidden="true"><use href="#i-scissors"/></svg><span>Устат</span></a>
+    <p>Барбершоп · Ош · учебный проект</p>
+    <a href="https://knifell.github.io/ilyaz-web-portfolio/#work">Вернуться в портфолио ↗</a>
+  </footer>
+
+  <a class="mobile-cta btn btn-accent" href="#booking" id="mobile-cta">Записаться онлайн</a>
+
+  <dialog id="message-dialog" aria-labelledby="message-title">
+    <div class="dialog-head"><h2 id="message-title">Почти готово!</h2><button class="icon-btn" type="button" data-close aria-label="Закрыть"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <p>Так будет выглядеть сообщение в WhatsApp.</p>
+    <pre id="message-preview"></pre>
+    <div class="dialog-actions">
+      <button class="btn btn-ghost" type="button" id="copy-message"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>Скопировать</button>
+      <a class="btn btn-accent" id="whatsapp-link" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Открыть WhatsApp</a>
+    </div>
+    <p class="dialog-note">Учебный проект: получателя вы выбираете сами, запись автоматически не создаётся.</p>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <noscript><p class="wrap">Для онлайн-записи включите JavaScript.</p></noscript>
+</body>
+</html>
