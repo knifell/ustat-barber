@@ -266,3 +266,6 @@ dialog > p { color: var(--muted); }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Удобство на телефоне */
+.footer a { display: inline-flex; align-items: center; min-height: 44px; }
